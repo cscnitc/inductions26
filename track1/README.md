@@ -50,6 +50,7 @@ This year, we are inducting for the following domains -
 4. [AI/ML attacks](./aiml)
 5. [Forensics](./forensics)
 6. [Pentesting](./pentesting)
+7. [OSINT](./osint)
 
 Click each domain to view their respective tasks
 
