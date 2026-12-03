@@ -22,4 +22,11 @@ Web exploitation challenge. Capture both flags.
 
 ---
 
-Do not attack the host, other players, or services outside the challenge URLs.
+# IMPORTANT INFO:
+
+Deliverables: writeup containing, (for each Task)
+
+    1. Flag captured
+    2. Brief explanation of tool used , solving approach, screenshots of solves where relevant.
+
+---
