@@ -1,5 +1,5 @@
 [go back up](./..)
-# Track 1 Inductions
+# Inductions
 
 # PLEASE READ THIS ENTIRE DOCUMENT VERY CAREFULLY!
 
@@ -10,7 +10,7 @@ The process is divided into 2 rounds -
 This repository is for submitting the tasks for Round 1.
 
 
-All prospective inductees will have 10 days to submit the tasks - till 11:59PM, 8th November, 2026.
+All prospective inductees will have 10 days to submit the tasks - till 11:59PM, 31th December, 2026.
 
 The tasks are grouped by domain, and in general, each individual must submit tasks in atleast 2 domains to continue(exceptions are listed as such where they apply). There will be bonus tasks for those who weren't able to do enough tasks, have time, want to challenge themselves, or want to show off their existing cybersec skills.
 
@@ -35,7 +35,7 @@ We hope that this small paragraph has convinced you on how to use AI. If not, be
 
 ## Submission
 
-While we highly recommend submitting *ALL* the tasks in a particular domain, we are considerate to beginners, and it is fine if you submit a single task in each domain. Each domain will have a "dummy" task called Task 0, that is supposed to help you get acquainted with the absolute basics of the domain.
+While we highly recommend submitting *ALL* the tasks in a particular domain, we are considerate to beginners, and it is fine if you submit a single task in each domain. Few domains will have a "dummy" task called Task 0, that is supposed to help you get acquainted with the absolute basics of the domain.
 
 Make sure to submit your tasks, even if you "feel" they're wrong/incomplete. We value effort and attempts a lot, so don't be disheartened if you couldn't finish the tasks on time. Feel free to ask doubts, and hints in the group chat, but DO NOT share the solutions in the group or your friends, no matter how close they are. Likewise, we also expect you to not ask solutions from your friends.
 
