@@ -11,3 +11,8 @@ This is one of those domains where having a textbook explain stuff to you reward
 Taking part in past or upcoming CTFs are also a great way of engaging with this field. CyLab security academy (which took over picoCTF [and also mentioned in the reversing domain as a good resource]) has a dedicated track for crypto challenges.
 
 Good luck! Should you choose to accept it, we shall meet at the interviews upon satisfactory completion of the tasks. 
+
+## Tasks
+
+- [Task 0](./tASK0)
+- [Task 1](./tASK2)
