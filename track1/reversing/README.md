@@ -30,9 +30,9 @@ Three challenges await you, arranged in increasing order of difficulty.
 
 | Challenge | Difficulty |
 |---|---|
-| Task 1 | Easy |
-| Task 2 | Medium |
-| Task 3 | Hard |
+| [Task 1](./Task_1) | Easy |
+| [Task 2](./Task_2) | Medium |
+| [Task 3](./Task_3) | Hard |
 
 All three challenge binaries are provided in this repository.
 
