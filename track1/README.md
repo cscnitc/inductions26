@@ -48,8 +48,7 @@ This year, we are inducting for the following domains -
 3. [Web exploitation](./track1/webexp)
 4. [AI/ML attacks](./track1/aiml)
 5. [Forensics](./track1/forensics)
-6. [Pentesting](./track1/pentesting)
-7. [OSINT](./track1/osint)
+6. [OSINT](./track1/osint)
 
 Click each domain to view their respective tasks
 
