@@ -43,13 +43,13 @@ To submit, create a write-up document detailing your solution process for all th
 ## Domains
 
 This year, we are inducting for the following domains -
-1. [Cryptography](./track1/crypto)
-2. [Reverse engineering](./track1/reversing)
-3. [Web exploitation](./track1/webexp)
-4. [AI/ML attacks](./track1/aiml)
-5. [Forensics](./track1/forensics)
-6. [OSINT](./track1/osint)
+1. [Cryptography](/track1/crypto)
+2. [Reverse engineering](/track1/reversing)
+3. [Web exploitation](/track1/webexp)
+4. [AI/ML attacks](/track1/aiml)
+5. [Forensics](/track1/forensics)
+6. [OSINT](/track1/osint)
 
 Click each domain to view their respective tasks
 
-Also, here are the [bonus tasks](./track1/bonus)
+Also, here are the [bonus tasks](/track1/bonus)
