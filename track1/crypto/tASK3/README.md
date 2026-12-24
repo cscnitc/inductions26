@@ -1,5 +1,10 @@
 # Task 3: Prime?
 
+<p align="center">
+  <img src="namumkin.jpg" alt="a still from the film Don" width="300"><br>
+  <em>factor this? mushkil hi nahi, namumkin hai</em>
+</p>
+
 > *eeny, meeny, miny, moe,*  
 > *catch a factor by the toe,*  
 > *split it and the rest will show,*  

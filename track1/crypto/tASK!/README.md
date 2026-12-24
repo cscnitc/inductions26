@@ -1,5 +1,10 @@
 # Task 1: MessBot
 
+<p align="center">
+  <img src="thali.png" alt="the same mess meal, served again" width="300"><br>
+  <em>same nonce(nse), different day</em>
+</p>
+
 Esha has moved on from Aliya and Bhuvan (for now). Her new obsession is **MessBot**, the hostel's "end-to-end encrypted" announcement bot. It only tells paying residents what's for dinner.
 
 Esha hung around the mess for a day and captured every broadcast: [`broadcasts.txt`](./broadcasts.txt), one ciphertext per line, in hex. She also found the bot's developer on a forum, asking why their code "works but feels off":

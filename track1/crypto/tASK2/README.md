@@ -1,5 +1,10 @@
 # Task 2: Isha
 
+<p align="center">
+  <img src="twilight.jpg" alt="a sky that is half night and half sunrise" width="300"><br>
+  <em>everyone belongs to a team</em>
+</p>
+
 Esha has had a glow-up. She now goes by **Isha**, has (mostly) stopped stalking people, and has made two new friends: Magreb and Fejar.
 
 She's a little insecure about it tho. Whenever someone asks who she hangs out with these days, she just says *"oh, Dusck and Don"*.
